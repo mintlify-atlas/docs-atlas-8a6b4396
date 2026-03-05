@@ -1,0 +1,96 @@
+{
+  "projectType": "frontend",
+  "projectName": "GameHub",
+  "projectDescription": "A Vue 3 frontend application for videogame administration with user management, game library, and subscription features",
+  "theme": "palm",
+  "primaryColor": "#8727fc",
+  "lightColor": "#8c51fc",
+  "darkColor": "#0c040c",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "installation", "quickstart"]
+          },
+          {
+            "group": "Core Concepts",
+            "pages": ["core-concepts/architecture", "core-concepts/authentication", "core-concepts/routing"]
+          },
+          {
+            "group": "Features",
+            "pages": [
+              "features/game-management",
+              "features/user-management",
+              "features/library-system",
+              "features/subscriptions"
+            ]
+          },
+          {
+            "group": "Components",
+            "pages": [
+              "components/overview",
+              "components/auth-components",
+              "components/game-components",
+              "components/user-components"
+            ]
+          },
+          {
+            "group": "API Integration",
+            "pages": [
+              "api/overview",
+              "api/authentication",
+              "api/games",
+              "api/library",
+              "api/subscriptions",
+              "api/users"
+            ]
+          }
+        ]
+      },
+      {
+        "tab": "Development",
+        "groups": [
+          {
+            "group": "Setup",
+            "pages": ["development/environment", "development/configuration"]
+          },
+          {
+            "group": "Guides",
+            "pages": [
+              "development/building",
+              "development/testing",
+              "development/deployment"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Game catalog with CRUD operations",
+    "User authentication and role-based access",
+    "Personal game library management",
+    "Subscription and purchase system",
+    "Admin dashboard for user management",
+    "Vuetify Material Design UI"
+  ],
+  "publicApiSurface": [
+    "Auth.Login({ data })",
+    "Auth.Register({ data })",
+    "Auth.GetInfo()",
+    "Auth.Logout()",
+    "Game.getGames()",
+    "Game.addGame(data)",
+    "Game.editGame({ id, data })",
+    "Game.deleteGame(id)",
+    "Library.getLibrary()",
+    "Library.addLibrary(data)",
+    "Subs.getSubs()",
+    "Subs.asignSub(data)",
+    "Subs.deleteSub(data)",
+    "User.getUsers()"
+  ]
+}
